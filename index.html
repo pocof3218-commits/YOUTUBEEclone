@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f0f0f" />
+    <title>YouTube — Explore</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-area">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Toggle menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+        </button>
+        <a class="brand" href="#" aria-label="YouTube home">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.98 2.98 0 0 0-2.1-2.1C17.63 4.58 12 4.58 12 4.58s-5.63 0-7.48.5a2.98 2.98 0 0 0-2.1 2.1C1.92 9.04 1.92 12 1.92 12s0 2.96.5 4.81a2.98 2.98 0 0 0 2.1 2.1c1.85.5 7.48.5 7.48.5s5.63 0 7.48-.5a2.98 2.98 0 0 0 2.1-2.1c.5-1.85.5-4.81.5-4.81s0-2.96-.5-4.81ZM9.96 15.58V8.42L16.18 12l-6.22 3.58Z" /></svg></span>
+          <span class="brand-name">YouTube</span><sup>US</sup>
+        </a>
+      </div>
+
+      <form class="search" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">Search</label>
+        <input id="searchInput" type="search" placeholder="Search" autocomplete="off" />
+        <button class="search-submit" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 5 5" /></svg>
+        </button>
+        <button class="icon-button voice-button" type="button" aria-label="Search with your voice">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8" /></svg>
+        </button>
+      </form>
+
+      <div class="top-actions">
+        <button class="icon-button create-button" aria-label="Create"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg><span>Create</span></button>
+        <button class="icon-button notification-button" aria-label="Notifications"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12h4" /></svg><i></i></button>
+        <button class="profile-button" aria-label="Account">A</button>
+      </div>
+    </header>
+
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <nav>
+        <a class="nav-link active" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" /></svg></span><span>Home</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16" /><path d="m9 2 3 3-3 3m6 1 3 3-3 3m-6 1 3 3-3 3" /></svg></span><span>Shorts</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m10 9 5 3-5 3z" /></svg></span><span>Subscriptions</span></a>
+        <div class="nav-divider"></div>
+        <a class="nav-link section-link" href="#"><span>You <span class="chevron">›</span></span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM7 9h10M7 13h7" /></svg></span><span>Your channel</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 4v5h5M5 9a8 8 0 1 1-1 6" /><path d="M12 7v5l3 2" /></svg></span><span>History</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5" /></svg></span><span>Playlists</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.64-6.36M3 4v5h5" /><path d="M12 7v5l4 2" /></svg></span><span>Watch later</span></a>
+        <a class="nav-link" href="#"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="m12 20-1.4-1.27C5.6 14.2 2.5 11.39 2.5 7.95A5.45 5.45 0 0 1 8 2.5c1.54 0 3.02.72 4 1.86a5.46 5.46 0 0 1 9.5 3.59c0 3.44-3.1 6.25-8.1 10.79z" /></svg></span><span>Liked videos</span></a>
+        <div class="nav-divider"></div>
+        <p class="sidebar-heading">Subscriptions</p>
+        <a class="nav-link channel-link" href="#"><span class="channel-avatar avatar-purple">C</span><span>Code with Chris</span><i class="live-dot"></i></a>
+        <a class="nav-link channel-link" href="#"><span class="channel-avatar avatar-orange">M</span><span>MinuteEarth</span></a>
+        <a class="nav-link channel-link" href="#"><span class="channel-avatar avatar-blue">S</span><span>Studio Sessions</span><i class="unread-dot"></i></a>
+      </nav>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+      <div class="category-bar" id="categoryBar" aria-label="Video categories"></div>
+      <section class="video-grid" id="videoGrid" aria-live="polite"></section>
+      <div class="empty-state" id="emptyState" hidden>
+        <span class="empty-icon">⌕</span>
+        <h2>No videos found</h2>
+        <p>Try a different search or category.</p>
+      </div>
+    </main>
+
+    <dialog class="video-dialog" id="videoDialog">
+      <button class="dialog-close" id="dialogClose" aria-label="Close video">×</button>
+      <div class="dialog-player" id="dialogPlayer"></div>
+      <div class="dialog-info">
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogMeta"></p>
+        <p id="dialogDescription"></p>
+      </div>
+    </dialog>
+    <script></script>
+  </body>
+</html>
